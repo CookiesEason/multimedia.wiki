@@ -1,9 +1,8 @@
+### 获取个人信息
 ```
 GET /api/user/info
 ```
-
-Request
-
+Head
 ```
 Authorization:token
 ```
@@ -28,5 +27,30 @@ Response
             }
         ]
     }
+}
+```
+### 更新个人信息
+```
+POST /api/user/info
+```
+
+Head
+
+```
+Authorization:token
+```
+Request
+```
+{
+  "nickname":"nickname",
+   "xxx":"xxx"
+}
+```
+Response
+
+```
+{
+    "code": 1,
+    "msg": "成功"
 }
 ```
