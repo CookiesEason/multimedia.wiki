@@ -1,1 +1,1 @@
-Welcome to the multimedia wiki!
+API Document
