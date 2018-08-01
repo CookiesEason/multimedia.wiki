@@ -41,9 +41,11 @@ Authorization:token
 ```
 Request
 ```
+form_data
 {
   "nickname":"nickname",
-   "xxx":"xxx"
+   "file":"headImg"
+   others.
 }
 ```
 Response
