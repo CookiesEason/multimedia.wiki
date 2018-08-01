@@ -41,11 +41,9 @@ Authorization:token
 ```
 Request
 ```
-form_data
 {
   "nickname":"nickname",
-  "file":"headImg"
-   others.
+  .....
 }
 ```
 Response
