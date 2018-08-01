@@ -2,7 +2,7 @@
 ```
 GET /api/user/info
 ```
-Head
+Header
 ```
 Authorization:token
 ```
@@ -34,7 +34,7 @@ Response
 POST /api/user/info
 ```
 
-Head
+Header
 
 ```
 Authorization:token
