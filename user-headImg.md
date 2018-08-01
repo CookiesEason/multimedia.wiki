@@ -16,7 +16,7 @@ Response
 {
     "code": 1,
     "msg": "成功",
-    "data": "https://picture-1253231183.cos.ap-shanghai.myqcloud.com/2018/8/1/d2510553-a5a6-453b-b901-bc0242c5596d.gif"
+    "data": "imgurl"
 }
 
 {
