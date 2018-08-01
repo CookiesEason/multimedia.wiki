@@ -44,7 +44,7 @@ Request
 form_data
 {
   "nickname":"nickname",
-   "file":"headImg"
+  "file":"headImg"
    others.
 }
 ```
