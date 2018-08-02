@@ -13,8 +13,12 @@ Response
     "code": 1,
     "msg": "成功",
     "data": {
-        "id": id,
+        "id": 15,
         "username": "username",
+        "email": "email",
+        "date": "data",
+        "active": boolean,
+        "enable": boolean,
         "userInfo": {
             "id": id,
             "nickname": "nickname",
