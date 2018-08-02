@@ -33,6 +33,9 @@ Response
     }
 }
 ```
+```
+失败则跳转登录页面
+```
 ### 更新个人信息
 ```
 POST /api/user/info
