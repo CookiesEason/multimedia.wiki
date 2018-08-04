@@ -19,7 +19,7 @@ Reponse
         "id": 15,
         "username": "123456789",
         "email": "837447352@qq.com",
-        "date": "2018-08-02T06:03:04.000+0000",
+        "date": "2018-08-04 13:21:05",
         "active": true,
         "enable": true,
         "userInfo": {
