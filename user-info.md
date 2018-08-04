@@ -16,7 +16,7 @@ Response
         "id": 15,
         "username": "username",
         "email": "email",
-        "date": "data",
+        "date": "data",//2018-08-04 13:21:05
         "active": boolean,
         "enable": boolean,
         "userInfo": {
