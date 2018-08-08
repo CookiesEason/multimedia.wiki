@@ -2,7 +2,7 @@
 
 * [注册](https://github.com/CookiesEason/multimedia/wiki/user-register)
 * [登录](https://github.com/CookiesEason/multimedia/wiki/user-login)
-* [个人信息](https://github.com/CookiesEason/multimedia/wiki/user-info)
+* [个人信息查看和修改](https://github.com/CookiesEason/multimedia/wiki/user-info)
 * [上传头像](https://github.com/CookiesEason/multimedia/wiki/user-headImg)
 * [激活邮箱](https://github.com/CookiesEason/multimedia/wiki/active-email)
 
