@@ -28,4 +28,4 @@
 * [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 ## Admin
 
-* [users](https://github.com/CookiesEason/multimedia/wiki/users)
+* [获取所有用户信息](https://github.com/CookiesEason/multimedia/wiki/users)
