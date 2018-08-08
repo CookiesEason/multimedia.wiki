@@ -17,6 +17,15 @@
 * [获取自己的所有视频](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E8%87%AA%E5%B7%B1%E7%9A%84%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
 * [按类别获取所有视频](https://github.com/CookiesEason/multimedia/wiki/%E6%8C%89%E7%B1%BB%E5%88%AB%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
 * [视频点赞](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E7%82%B9%E8%B5%9E)
+### 视频评论
+
+* [添加视频评论](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
+* [获取某视频下的评论和回复](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%A7%86%E9%A2%91%E4%B8%8B%E7%9A%84%E6%89%80%E6%9C%89%E8%AF%84%E8%AE%BA%E5%92%8C%E5%9B%9E%E5%A4%8D)
+* [删除视频评论](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
+* [点赞视频评论](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
+* [视频评论回复](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E5%9B%9E%E5%A4%8D)
+* [删除回复](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
+* [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 ## Admin
 
 * [users](https://github.com/CookiesEason/multimedia/wiki/users)
