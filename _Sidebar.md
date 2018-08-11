@@ -29,3 +29,11 @@
 ## Admin
 
 * [获取所有用户信息](https://github.com/CookiesEason/multimedia/wiki/users)
+* [更新用户](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%9B%B4%E6%96%B0%E7%94%A8%E6%88%B7)
+* [搜索用户](https://github.com/CookiesEason/multimedia/wiki/%E6%90%9C%E7%B4%A2%E7%94%A8%E6%88%B7)
+* [删除用户](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E7%94%A8%E6%88%B7)
+* [禁用启用用户](https://github.com/CookiesEason/multimedia/wiki/%E7%A6%81%E7%94%A8%E5%90%AF%E7%94%A8%E7%94%A8%E6%88%B7)
+* [管理员列表](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E5%88%97%E8%A1%A8)
+* [添加管理员](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E7%AE%A1%E7%90%86%E5%91%98)
+* [角色列表](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8)
+* [改变用户角色](https://github.com/CookiesEason/multimedia/wiki/%E6%94%B9%E5%8F%98%E8%A7%92%E8%89%B2)
