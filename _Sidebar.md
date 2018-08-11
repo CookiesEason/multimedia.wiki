@@ -27,7 +27,7 @@
 * [删除回复](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 * [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 ## Admin
-
+### Users
 * [获取所有用户信息](https://github.com/CookiesEason/multimedia/wiki/users)
 * [更新用户](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%9B%B4%E6%96%B0%E7%94%A8%E6%88%B7)
 * [搜索用户](https://github.com/CookiesEason/multimedia/wiki/%E6%90%9C%E7%B4%A2%E7%94%A8%E6%88%B7)
