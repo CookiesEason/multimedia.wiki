@@ -37,3 +37,9 @@
 * [添加管理员](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E7%AE%A1%E7%90%86%E5%91%98)
 * [角色列表](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8)
 * [改变用户角色](https://github.com/CookiesEason/multimedia/wiki/%E6%94%B9%E5%8F%98%E8%A7%92%E8%89%B2)
+### Video
+#### Tag
+* [获取标签](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%A0%87%E7%AD%BE)
+* [添加标签](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE)
+* [更新标签](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E6%A0%87%E7%AD%BE)
+* [删除标签](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%A0%87%E7%AD%BE)
