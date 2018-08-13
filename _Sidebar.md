@@ -42,6 +42,7 @@
 * [视频更新](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%A7%86%E9%A2%91%E6%9B%B4%E6%96%B0)
 * [视频搜索](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%A7%86%E9%A2%91%E6%90%9C%E7%B4%A2)
 * [视频审核](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E5%AE%A1%E6%A0%B8%E8%A7%86%E9%A2%91)
+* [视频删除](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91)
 #### Tag
 * [获取标签](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%A0%87%E7%AD%BE)
 * [添加标签](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE)
