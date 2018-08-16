@@ -10,8 +10,8 @@
 * [粉丝列表](https://github.com/CookiesEason/multimedia/wiki/%E7%B2%89%E4%B8%9D%E5%88%97%E8%A1%A8)
 * [确认是否已关注](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%B7%B2%E5%85%B3%E6%B3%A8%E7%94%A8%E6%88%B7)
 * [消息列表](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E9%80%9A%E7%9F%A5%E6%B6%88%E6%81%AF)
-* [未读消息数量] (https://github.com/CookiesEason/multimedia/wiki/%E6%9C%AA%E8%AF%BB%E6%B6%88%E6%81%AF%E6%95%B0%E9%87%8F)
-* [删除消息] (https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
+* [未读消息数量](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%AA%E8%AF%BB%E6%B6%88%E6%81%AF%E6%95%B0%E9%87%8F)
+* [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 ## Video
 
 * [添加视频](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91)
