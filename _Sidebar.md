@@ -11,7 +11,7 @@
 * [消息列表](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E9%80%9A%E7%9F%A5%E6%B6%88%E6%81%AF)
 * [未读消息数量](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%AA%E8%AF%BB%E6%B6%88%E6%81%AF%E6%95%B0%E9%87%8F)
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
-
+* [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 ## Question
 * [获取题目](https://github.com/CookiesEason/multimedia/wiki/%E9%9A%8F%E6%9C%BA%E8%8E%B7%E5%8F%9610%E9%81%93%E9%A2%98%E7%9B%AE)
 * [提交答案](https://github.com/CookiesEason/multimedia/wiki/%E6%8F%90%E4%BA%A4%E7%AD%94%E6%A1%88)
