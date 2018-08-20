@@ -28,14 +28,15 @@
 * [视频点赞](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E7%82%B9%E8%B5%9E)
 * [增加播放次数](https://github.com/CookiesEason/multimedia/wiki/%E6%92%AD%E6%94%BE%E6%AC%A1%E6%95%B0)
 * [观看历史记录](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%82%E7%9C%8B%E5%8E%86%E5%8F%B2%E8%AE%B0%E5%BD%95)
-### VideoComment
-* [添加视频评论](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
-* [获取某视频下的评论和回复](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%A7%86%E9%A2%91%E4%B8%8B%E7%9A%84%E6%89%80%E6%9C%89%E8%AF%84%E8%AE%BA%E5%92%8C%E5%9B%9E%E5%A4%8D)
-* [删除视频评论](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
-* [点赞视频评论](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA)
-* [视频评论回复](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E5%9B%9E%E5%A4%8D)
+
+## Comment
+* [添加评论](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E8%AF%84%E8%AE%BA)
+* [获取评论和回复](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E8%A7%86%E9%A2%91%E6%88%96%E6%96%87%E7%AB%A0%E6%89%80%E6%9C%89%E8%AF%84%E8%AE%BA%E5%92%8C%E5%9B%9E%E5%A4%8D)
+* [删除评论](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%AF%84%E8%AE%BA)
+* [点赞评论](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%AF%84%E8%AE%BA)
+* [评论回复](https://github.com/CookiesEason/multimedia/wiki/%E8%AF%84%E8%AE%BA%E5%9B%9E%E5%A4%8D)
 * [删除回复](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
-* [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%A7%86%E9%A2%91%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
+* [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 
 ## Admin
 ### Users
