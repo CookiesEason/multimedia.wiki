@@ -20,7 +20,7 @@
 * [获取所有文章](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E6%96%87%E7%AB%A0)
 * [分类获取文章](https://github.com/CookiesEason/multimedia/wiki/%E6%8C%89%E5%88%86%E7%B1%BB%E8%8E%B7%E5%8F%96%E6%96%87%E7%AB%A0)
 * [查看某文章](https://github.com/CookiesEason/multimedia/wiki/%E6%9F%A5%E7%9C%8B%E6%9F%90%E6%96%87%E7%AB%A0)
-* [查看某用户所有文章] (https://github.com/CookiesEason/multimedia/wiki/%E6%9F%A5%E7%9C%8B%E6%9F%90%E7%94%A8%E6%88%B7%E6%89%80%E6%9C%89%E6%96%87%E7%AB%A0)
+* [查看某用户所有文章](https://github.com/CookiesEason/multimedia/wiki/%E6%9F%A5%E7%9C%8B%E6%9F%90%E7%94%A8%E6%88%B7%E6%89%80%E6%9C%89%E6%96%87%E7%AB%A0)
 * [查看自己的文章](https://github.com/CookiesEason/multimedia/wiki/%E6%9F%A5%E7%9C%8B%E8%87%AA%E5%B7%B1%E6%96%87%E7%AB%A0)
 * [发布文章](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E6%96%87%E7%AB%A0)
 * [更新文章](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E6%96%87%E7%AB%A0)
