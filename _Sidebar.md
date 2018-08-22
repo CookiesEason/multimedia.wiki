@@ -69,6 +69,11 @@
 * [改变用户角色](https://github.com/CookiesEason/multimedia/wiki/%E6%94%B9%E5%8F%98%E8%A7%92%E8%89%B2)
 
 ### Article
+* [获取文章列表](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%8E%B7%E5%8F%96%E6%96%87%E7%AB%A0%E5%88%97%E8%A1%A8)
+* [搜索文章](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E6%90%9C%E7%B4%A2%E6%96%87%E7%AB%A0)
+* [更新文章](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E6%9B%B4%E6%96%B0%E6%96%87%E7%AB%A0)
+* [审核文章](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E6%96%87%E7%AB%A0%E5%AE%A1%E6%A0%B8)
+* [删除文章](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E6%96%87%E7%AB%A0%E5%88%A0%E9%99%A4)
 
 ### Video
 * [获取视频列表](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%8E%B7%E5%8F%96%E8%A7%86%E9%A2%91%E5%88%97%E8%A1%A8)
