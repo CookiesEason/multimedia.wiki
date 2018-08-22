@@ -95,3 +95,8 @@
 * [添加题目](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E9%A2%98%E7%9B%AE)
 * [编辑题目](https://github.com/CookiesEason/multimedia/wiki/%E7%BC%96%E8%BE%91%E9%A2%98%E7%9B%AE)
 * [删除题目](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E9%A2%98%E7%9B%AE)
+
+## Message
+* [消息列表](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5(%E5%AE%A1%E6%A0%B8%E9%80%9A%E7%9F%A5))
+* [未读消息数量](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%9C%AA%E8%AF%BB%E6%B6%88%E6%81%AF%E6%95%B0%E9%87%8F)
+* [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E7%AE%A1%E7%90%86%E5%91%98%E6%B6%88%E6%81%AF)
