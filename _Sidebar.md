@@ -56,6 +56,7 @@
 * [点赞回复](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E8%AF%84%E8%AE%BA%E4%B8%8B%E7%9A%84%E5%9B%9E%E5%A4%8D)
 
 ## Admin
+
 ### Users
 * [获取所有用户信息](https://github.com/CookiesEason/multimedia/wiki/users)
 * [更新用户](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%9B%B4%E6%96%B0%E7%94%A8%E6%88%B7)
@@ -66,6 +67,9 @@
 * [添加管理员](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E7%AE%A1%E7%90%86%E5%91%98)
 * [角色列表](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%92%E8%89%B2%E5%88%97%E8%A1%A8)
 * [改变用户角色](https://github.com/CookiesEason/multimedia/wiki/%E6%94%B9%E5%8F%98%E8%A7%92%E8%89%B2)
+
+### Article
+
 ### Video
 * [获取视频列表](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%8E%B7%E5%8F%96%E8%A7%86%E9%A2%91%E5%88%97%E8%A1%A8)
 * [视频更新](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%A7%86%E9%A2%91%E6%9B%B4%E6%96%B0)
