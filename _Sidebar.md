@@ -46,6 +46,7 @@
 * [删除视频](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E8%A7%86%E9%A2%91)
 * [查看某个视频](https://github.com/CookiesEason/multimedia/wiki/%E6%9F%A5%E7%9C%8B%E6%9F%90%E4%B8%AA%E8%A7%86%E9%A2%91)
 * [获取所有视频](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
+* [按小标签获取视频](https://github.com/CookiesEason/multimedia/wiki/%E6%8C%89%E5%B0%8F%E6%A0%87%E7%AD%BE%E8%8E%B7%E5%8F%96%E8%A7%86%E9%A2%91)
 * [获取某个用户的所有视频](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%9F%90%E4%B8%AA%E7%94%A8%E6%88%B7%E7%9A%84%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
 * [获取自己的所有视频](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E8%87%AA%E5%B7%B1%E7%9A%84%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
 * [按类别获取所有视频](https://github.com/CookiesEason/multimedia/wiki/%E6%8C%89%E7%B1%BB%E5%88%AB%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%A7%86%E9%A2%91)
