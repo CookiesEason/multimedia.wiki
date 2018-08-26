@@ -24,6 +24,9 @@
 
 ## Report
 * [举报](https://github.com/CookiesEason/multimedia/wiki/%E4%B8%BE%E6%8A%A5)
+
+## Tag
+
 ## Article
 * [获取所有文章](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E6%96%87%E7%AB%A0)
 * [分类获取文章](https://github.com/CookiesEason/multimedia/wiki/%E6%8C%89%E5%88%86%E7%B1%BB%E8%8E%B7%E5%8F%96%E6%96%87%E7%AB%A0)
@@ -89,6 +92,8 @@
 * [添加分类](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E6%A0%87%E7%AD%BE)
 * [更新分类](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E6%A0%87%E7%AD%BE)
 * [删除分类](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%A0%87%E7%AD%BE)
+
+### SmallTag
 
 ### Comment&Reply
 * [获取所有评论](https://github.com/CookiesEason/multimedia/wiki/%E5%90%8E%E5%8F%B0%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%AF%84%E8%AE%BA)
