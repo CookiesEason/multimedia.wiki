@@ -13,6 +13,8 @@
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 * [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 
+## File 
+* [上传图片(编辑器)]https://github.com/CookiesEason/multimedia/wiki/%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%EF%BC%88%E7%BC%96%E8%BE%91%E5%99%A8%EF%BC%89
 ## Search
 
 * [搜索文章](https://github.com/CookiesEason/multimedia/wiki/%E6%90%9C%E7%B4%A2%E6%96%87%E7%AB%A0)
