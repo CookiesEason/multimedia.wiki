@@ -8,3 +8,6 @@ API Document
 
 TODO 8.25
 举报，通知，小标签。 ✔
+
+TODO 8.27
+热度。 ✔
