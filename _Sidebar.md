@@ -126,3 +126,8 @@
 * [消息列表](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5(%E5%AE%A1%E6%A0%B8%E9%80%9A%E7%9F%A5))
 * [未读消息数量](https://github.com/CookiesEason/multimedia/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%9C%AA%E8%AF%BB%E6%B6%88%E6%81%AF%E6%95%B0%E9%87%8F)
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E7%AE%A1%E7%90%86%E5%91%98%E6%B6%88%E6%81%AF)
+
+## Annoucements
+* [发布](https://github.com/CookiesEason/multimedia/wiki/%E5%8F%91%E5%B8%83%E5%85%AC%E5%91%8A)
+* [更新](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E5%85%AC%E5%91%8A)
+* [删除公告](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E5%85%AC%E5%91%8A)
