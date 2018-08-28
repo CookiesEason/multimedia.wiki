@@ -13,6 +13,9 @@
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 * [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 
+## Announcements
+* [公告列表](https://github.com/CookiesEason/multimedia/wiki/%E5%85%AC%E5%91%8A%E5%88%97%E8%A1%A8)
+* [分类](https://github.com/CookiesEason/multimedia/wiki/%E5%85%AC%E5%91%8A%E5%88%97%E8%A1%A8(%E5%88%86%E7%B1%BB))
 ## Hot
 * [某用户热度](https://github.com/CookiesEason/multimedia/wiki/%E5%8D%95%E7%94%A8%E6%88%B7%E7%83%AD%E5%BA%A6)
 * [用户热度](https://github.com/CookiesEason/multimedia/wiki/%E7%94%A8%E6%88%B7%E7%83%AD%E5%BA%A6)
