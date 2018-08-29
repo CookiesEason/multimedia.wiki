@@ -13,6 +13,10 @@
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 * [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 
+## BaseData
+* [最新投稿](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E6%96%B0%E6%8A%95%E7%A8%BF)
+* [最近注册](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E8%BF%91%E6%B3%A8%E5%86%8C%E4%BA%BA%E6%95%B0)
+
 ## Announcements
 * [公告](https://github.com/CookiesEason/multimedia/wiki/%E5%85%AC%E5%91%8A%E5%86%85%E5%AE%B9)
 * [公告列表](https://github.com/CookiesEason/multimedia/wiki/%E5%85%AC%E5%91%8A%E5%88%97%E8%A1%A8)
