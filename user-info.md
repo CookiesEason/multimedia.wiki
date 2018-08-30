@@ -13,21 +13,26 @@ Response
     "code": 1,
     "msg": "成功",
     "data": {
-        "id": 15,
-        "username": "username",
-        "email": "email",
-        "date": "data",//2018-08-04 13:21:05
-        "active": boolean,
-        "enable": boolean,
+        "id": 1,
+        "username": "837447352@qq.com",
+        "date": "2018-08-22 13:10:47",
+        "active": true,
+        "enable": true,
         "userInfo": {
-            "id": id,
-            "nickname": "nickname",
-            "headImgUrl": "headImgUrl"
+            "id": 5,
+            "nickname": "帅哥一号",
+            "headImgUrl": "",
+            "signature": "个性签名",
+            "introduction": "简介",
+            "sex": "保密",
+            "province": "浙江",
+            "city": "杭州",
+            "zone": null
         },
         "roleList": [
             {
-                "id": 1,
-                "role": "role"
+                "id": 2,
+                "role": "ROLE_ADMIN"
             }
         ]
     }
