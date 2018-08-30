@@ -3,6 +3,7 @@
 * [登录](https://github.com/CookiesEason/multimedia/wiki/user-login)
 * [个人信息查看和修改](https://github.com/CookiesEason/multimedia/wiki/user-info)
 * [上传头像](https://github.com/CookiesEason/multimedia/wiki/user-headImg)
+* [更新个人签名](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E4%B8%AA%E6%80%A7%E7%AD%BE%E5%90%8D)
 * [激活邮箱](https://github.com/CookiesEason/multimedia/wiki/active-email)
 * [关注列表](https://github.com/CookiesEason/multimedia/wiki/%E5%85%B3%E6%B3%A8%E5%88%97%E8%A1%A8)
 * [关注取关](https://github.com/CookiesEason/multimedia/wiki/%E5%85%B3%E6%B3%A8%E5%8F%96%E5%85%B3%E7%94%A8%E6%88%B7)
