@@ -1,6 +1,6 @@
 ### 获取个人信息
 ```
-GET /api/user/info
+GET /api/user/info/{userId}
 ```
 Header
 ```
