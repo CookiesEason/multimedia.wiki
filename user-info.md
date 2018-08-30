@@ -49,8 +49,13 @@ Authorization:token
 Request
 ```
 {
-  "nickname":"nickname",
-  .....
+    "nickname": "帅哥一号",
+    "signature": "个性签名",
+    "introduction": "简介",
+    "sex": "保密",
+    "province": "浙江",
+    "city": "杭州"
+    "zone":"zone"
 }
 ```
 Response
