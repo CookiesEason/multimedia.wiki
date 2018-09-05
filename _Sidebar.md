@@ -17,6 +17,13 @@
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 * [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 
+### 雷达图
+* [粉丝增量分布](https://github.com/CookiesEason/multimedia/wiki/%E7%B2%89%E4%B8%9D%E5%A2%9E%E9%87%8F%E5%88%86%E5%B8%83)
+* [热门分布](https://github.com/CookiesEason/multimedia/wiki/%E7%83%AD%E9%97%A8%E5%88%86%E5%B8%83)
+* [文章分布](https://github.com/CookiesEason/multimedia/wiki/%E6%96%87%E7%AB%A0%E5%88%86%E5%B8%83)
+* [视频分布](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E5%88%86%E5%B8%83)
+* [点赞分布](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E5%88%86%E5%B8%83)
+
 ## BaseData
 * [最新投稿](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E6%96%B0%E6%8A%95%E7%A8%BF)
 * [最近注册](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E8%BF%91%E6%B3%A8%E5%86%8C%E4%BA%BA%E6%95%B0)
