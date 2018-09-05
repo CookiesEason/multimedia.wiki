@@ -17,7 +17,7 @@
 * [删除消息](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%B6%88%E6%81%AF%E9%80%9A%E7%9F%A5)
 * [是否具有评论权限](https://github.com/CookiesEason/multimedia/wiki/%E6%98%AF%E5%90%A6%E5%85%B7%E6%9C%89%E8%AF%84%E8%AE%BA%E6%9D%83%E9%99%90)
 
-### 雷达图
+### Proportion
 * [粉丝增量分布](https://github.com/CookiesEason/multimedia/wiki/%E7%B2%89%E4%B8%9D%E5%A2%9E%E9%87%8F%E5%88%86%E5%B8%83)
 * [热门分布](https://github.com/CookiesEason/multimedia/wiki/%E7%83%AD%E9%97%A8%E5%88%86%E5%B8%83)
 * [文章分布](https://github.com/CookiesEason/multimedia/wiki/%E6%96%87%E7%AB%A0%E5%88%86%E5%B8%83)
