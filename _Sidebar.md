@@ -154,6 +154,6 @@
 * [删除公告](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E5%85%AC%E5%91%8A)
 
 ## Picture
-* [上传]()
-* [更新]()
-* [删除]()
+* [上传](https://github.com/CookiesEason/multimedia/wiki/%E5%85%A8%E5%B1%80%E5%9B%BE%E7%89%87%E4%B8%8A%E4%BC%A0)
+* [更新](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E5%8A%A8%E6%80%81%E5%9B%BE%E7%89%87)
+* [删除](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E5%8A%A8%E6%80%81%E5%9B%BE%E7%89%87)
