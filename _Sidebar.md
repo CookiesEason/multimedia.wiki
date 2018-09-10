@@ -152,3 +152,8 @@
 * [发布](https://github.com/CookiesEason/multimedia/wiki/%E5%8F%91%E5%B8%83%E5%85%AC%E5%91%8A)
 * [更新](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E5%85%AC%E5%91%8A)
 * [删除公告](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E5%85%AC%E5%91%8A)
+
+## Picture
+* [上传]()
+* [更新]()
+* [删除]()
