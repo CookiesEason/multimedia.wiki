@@ -24,6 +24,11 @@
 * [视频分布](https://github.com/CookiesEason/multimedia/wiki/%E8%A7%86%E9%A2%91%E5%88%86%E5%B8%83)
 * [点赞分布](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E5%88%86%E5%B8%83)
 
+
+## Picture
+* [获取全站动态图片]
+* [按类别获取图片]
+
 ## BaseData
 * [最新投稿](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E6%96%B0%E6%8A%95%E7%A8%BF)
 * [最近注册](https://github.com/CookiesEason/multimedia/wiki/%E6%9C%80%E8%BF%91%E6%B3%A8%E5%86%8C%E4%BA%BA%E6%95%B0)
