@@ -69,7 +69,7 @@
 * [更新文章](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E6%96%87%E7%AB%A0)
 * [删除文章](https://github.com/CookiesEason/multimedia/wiki/%E5%88%A0%E9%99%A4%E6%96%87%E7%AB%A0)
 * [点赞文章](https://github.com/CookiesEason/multimedia/wiki/%E7%82%B9%E8%B5%9E%E6%96%87%E7%AB%A0)
-
+* [文章问题](https://github.com/CookiesEason/multimedia/wiki/%E8%8E%B7%E5%8F%96%E6%96%87%E7%AB%A0%E9%97%AE%E9%A2%98)
 ## Video
 * [添加视频](https://github.com/CookiesEason/multimedia/wiki/%E6%B7%BB%E5%8A%A0%E8%A7%86%E9%A2%91)
 * [更新视频](https://github.com/CookiesEason/multimedia/wiki/%E6%9B%B4%E6%96%B0%E8%A7%86%E9%A2%91)
